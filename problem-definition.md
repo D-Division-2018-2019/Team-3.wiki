@@ -28,11 +28,11 @@
 
 ## * Pair-wise comparison chart(PCC)
 
-|objectives|Automatic|Safe to use|Travel distance|Portable|Score|
+|objectives|Automatic|Safe to use|perform motion on ground |Portable|Score|
 |----------|---------|-----------|---------------|--------|-----|
 |Automatic|*****|0|1|1|2|
 |Safe to use|1|*****|1|1|3|
-|Travel distance|0|0|*****|0|0|
+|Perform motion on ground|0|0|*****|0|0|
 |Portable|0|0|1|*****|1|
 
 ## * Rank the objective in order of decreasing value of importance and the list is
@@ -40,7 +40,7 @@
 1.	Safe to use.
 2.	Automatic.
 3.	Portable.
-4.	Travel distance.
+4.	Motion on ground.
 
 ## * Problem definition-1
 
