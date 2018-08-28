@@ -1,6 +1,6 @@
 # Gathering Pertinent Information
 
-* Introduction
+## * Introduction
 
 As the name suggests, this is a demonstration of one military application in which the system automatically launches a missile when any object is detected and it comes within the range. In the actual system, there is microwave RADAR that detects any object and immediately fires the missile to shoot the target.
 
@@ -8,7 +8,7 @@ As the name suggests, this is a demonstration of one military application in whi
  Missile is a flying weapon has its own engine so that it can travel a long distance before exploding at the aimed place.
  
 
-* Types of missile launcher
+## * Types of missile launcher
 
 1. Air to Air Missiles:
           An air-to-air missile (AAM) is a missile fired from an aircraft for the purpose of destroying another aircraft.
@@ -25,13 +25,13 @@ man-portable missile is an explosive-carrying, self-propelled projectile fired a
 
  5.man-portable missile is an explosive-carrying, self-propelled projectile fired at a target, while being small enough to be carried by a single person and fired while held on one's shoulder. The word "missile" in this context is used in its original broad sense which encompasses all guided missiles and unguided rockets. In many instances, although not technically defining all shoulder-fired missiles, the name bazooka is used as an informal name regularly, although the actual Bazooka is a type of shoulder-fired unguided rocket launcher in its own right.
 
-* Engine
+## * Engine
 
 Missiles are powered by an engine, generally either a type of rocket engine or jet engine. Rockets are generally of the solid propellant type for ease of maintenance and fast deployment, although some larger ballistic missiles use liquid-propellant rockets. Jet engines are generally used in cruise missiles, most commonly of the turbojet type, due to its relative simplicity and low frontal area. Turbofans and ramjets are the only other common forms of jet engine propulsion, although any type of engine could theoretically be used. Long-range missiles may have multiple engine stages, particularly in those launched from the surface. These stages may all be of similar types or may include a mix of engine types − for example, surface-launched cruise missiles often have a rocket booster for launching and a jet engine for sustained flight.
 
 Some missiles may have additional propulsion from another source at launch; for example, the V1 was launched by a catapult, and the MGM-51 Shillelagh was fired out of a tank gun (using a smaller charge than would be used for a shell).
 
-# Material collected
+## * Material collected
 
 |Sl.No.|Components|Mechanism principle identified|Links|
 |------|----------|------------------------------|-----|
@@ -43,7 +43,7 @@ Some missiles may have additional propulsion from another source at launch; for 
 |6|wheels|||
 |7|LED lights|||
 
-•	Cost  estimation
+## * Cost  estimation
 
 |Sl.no|Material |price|
 |------|------------|-------|
@@ -56,7 +56,7 @@ Some missiles may have additional propulsion from another source at launch; for 
 
 
 
-* Material information
+## * Material information
 
 1. Arduino
 
@@ -71,7 +71,7 @@ A rechargeable battery, storage battery, secondary cell, or accumulator is a typ
 Printed circuit board is the most common name but may also be called “printed wiring boards” or “printed wiring cards”.[5]
 
 
- DIY projects
+## *  DIY projects
 
 1. https://youtu.be/HmSlP_JvInQ
 
@@ -83,7 +83,7 @@ Images
 ![Image 2](https://goo.gl/images/tAJTGu)
 
 ![Image 3](https://goo.gl/images/DM1Kc3)
-# some solutions
+## * some solutions
 
 1. The fetch-o-Matic ball launcher
 
@@ -94,7 +94,7 @@ It will launch a tennis ball through air about 25 feet and roll on for another 2
 The machine was constructed using a pair of foam wheels and motors ,which is used to launch the ping pong ball.The balls are stored above the wheels in a cardboard tube and released by a mechanical flap when triggered.[2]
 
 
-* Reference
+## * Reference
 
 [1]https://makezine.com/projects/make-31/fetch-o-matic/
 [2]https://hackaday.com/2012/02/02/rapid-fire-remote-controlled-ping-pong-ball-turret/
