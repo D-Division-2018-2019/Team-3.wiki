@@ -71,6 +71,12 @@ Printed circuit board is the most common name but may also be called “printed 
 
 ![fig-PCB solder](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHHGHb_TN0Onz7uePD1-mN8u6P5ogRTd_mk_xHCL8ItxPG3UQn1w)
 
+## * Existing solution to the problem
+
+Mini missile launcher which already exist in market are not ensuring the safety of the kids.
+They are made up of plastic material and are not automatic to control,which does not entertain 
+the kids.And also they do not use the rechargeable battery.
+
 
 ## *  DIY projects
 
