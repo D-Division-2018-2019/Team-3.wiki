@@ -52,6 +52,7 @@ Some missiles may have additional propulsion from another source at launch; for 
 |3|PVC pipes|400|
 |4|PCB solder|300|
 |5|Wheels|100|
+|||1800|
 
 
 
