@@ -78,7 +78,7 @@ man-portable missile is an explosive-carrying, self-propelled projectile fired a
 
 ## * Material information
 
-1.###  Arduino
+###  Arduino
 
 ![fig-Arduino](https://upload.wikimedia.org/wikipedia/commons/7/71/Arduino-uno-perspective-transparent.png)
 
