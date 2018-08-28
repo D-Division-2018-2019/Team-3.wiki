@@ -16,7 +16,7 @@
 |6.|What should be the cost of missile launcher?|Identify constraints|
 |7.|How much missile it should launch?||
 |8.|what should be the maximum weight of missile launcher?||
-|9.|What type os motion it should performe?||
+|9.|What type os motion it should performe?|Establish function|
 |10.|Whether it sense the object near to it?||
 
 •	Clint’s objective
