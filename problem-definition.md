@@ -54,7 +54,7 @@ Design the missile launcher which should be safe to use ,automatic,portable and 
 
 ### Problem definition-2
 
-Design the missile launcher which should be safe to use ,automatic,portable,and should travel some distance .It should cost less the 4000/-,launch four missile and should weight maximum of 600-800gm.
+Design the missile launcher which should be safe to use ,automatic,portable,and should travel some distance .It should cost less the 4000/-,launch at least one missile and should weight maximum of 600-800gm.
 
 ### Establish the functions
 
@@ -63,7 +63,7 @@ Design the missile launcher which should be safe to use ,automatic,portable,and 
 
 ### Problem definition-3
 
-Design the missile launcher which should be safe to use , automatic, portable and should travel some distance. It should cost less than  4000/-,launch four missile and should weight maximum of 600-800gm. It should sense the object near to it.
+Design the missile launcher which should be safe to use , automatic, portable and should travel some distance. It should cost less than  4000/-,launch at least one missile and should weight maximum of 600-800gm. It should sense the object near to it.
 
 
 
