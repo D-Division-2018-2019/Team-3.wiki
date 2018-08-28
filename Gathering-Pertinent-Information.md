@@ -16,23 +16,28 @@ As the name suggests, this is a demonstration of one military application in whi
 
 1. Air to Air Missiles:
           An air-to-air missile (AAM) is a missile fired from an aircraft for the purpose of destroying another aircraft.
+
 ![fig-Air Missile](http://archive.defense.gov/dodcmsshare/newsphoto/2006-08/060815-F-2171A-017.jpg)
 
  2. Surface to Air Missiles:
            A surface-to-air missile (SAM), or ground-to-air missile (GTAM), is a Radar or infrared guided missile designed to be launched from the ground to destroy aircraft or other missiles.
+
  ![fig-surface missile](https://upload.wikimedia.org/wikipedia/commons/c/c3/BOMARC_A_Surface-to-Air_Missile.jpg)
 
  3. Defence Missiles:
            Defence Missiles are designed  to shield an entire country against incoming missiles, such as intercontinental ballistic missile (ICBMs) or other ballistic missiles.
+
 ![fig-Defence Missile](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTJqjcTdXnBqciffsluMwobJYaUcBdKaq28Qdh5yjsCd8pXX4mZw)
 
 
   4.Submarine Launched Ballistic Missile: 
       A submarine-launched ballistic missile (SLBM) is a ballistic missile capable of being launched from submarines.
 man-portable missile is an explosive-carrying, self-propelled projectile fired at a target, while being small enough to be carried by a single person and fired while held on one's shoulder. The word "missile" in this context is used in its original broad sense which encompasses all guided missiles and unguided rockets. In many instances, although not technically defining all shoulder-fired missiles, the name bazooka is used as an informal name regularly, although the actual Bazooka is a type of shoulder-fired unguided rocket launcher in its own right.
+
 ![fig-Submarine Ballistic Missile](https://www.epa.gov/sites/production/files/styles/large/public/2015-10/stennis_small.jpg)
 
  5.man-portable missile is an explosive-carrying, self-propelled projectile fired at a target, while being small enough to be carried by a single person and fired while held on one's shoulder. The word "missile" in this context is used in its original broad sense which encompasses all guided missiles and unguided rockets. In many instances, although not technically defining all shoulder-fired missiles, the name bazooka is used as an informal name regularly, although the actual Bazooka is a type of shoulder-fired unguided rocket launcher in its own right.
+
 ![fig-Man Portable Missile](https://www.army.mil/e2/c/images/2017/05/26/479397/size0.jpg)
 
 
@@ -80,6 +85,7 @@ man-portable missile is an explosive-carrying, self-propelled projectile fired a
 
 
 It is the microcontroller board based on the ATMega328p.It has 14 digital input/output pins,6 analogs inputs , a 16 MHz quartz, USB connection,power jak.[3]
+
 ![Arduino](https://www.google.com/imgres?imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F71%2FArduino-uno-perspective-transparent.png&imgrefurl=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AArduino-uno-perspective-transparent.png&docid=wGgJzcTVL0gjOM&tbnid=xDiNQGp80gfwAM%3A&vet=10ahUKEwjCupulmY_dAhUFq48KHez1ABYQMwjiASgCMAI..i&w=2176&h=1915&bih=602&biw=1242&q=arduino&ved=0ahUKEwjCupulmY_dAhUFq48KHez1ABYQMwjiASgCMAI&iact=mrc&uact=8)
 
 2. Rechargeable battary
@@ -92,6 +98,7 @@ A rechargeable battery, storage battery, secondary cell, or accumulator is a typ
 3. PCB solder
 
 Printed circuit board is the most common name but may also be called “printed wiring boards” or “printed wiring cards”.It is a board that has lines and pads that connect various points together there are traces that electrically connect the various connectors and components to each other.A pcb allows signals and power to be routed between physical devices.[5]
+
 ![fig-PCB solder](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHHGHb_TN0Onz7uePD1-mN8u6P5ogRTd_mk_xHCL8ItxPG3UQn1w)
 
 
@@ -121,6 +128,8 @@ Toy anti aircraft missile launcher uses tactile switches that are wired to a cor
 ![fig-anti aircraft missile launcher](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfrOPlSaBfxRPKxjNerOnOJypLkRwGp67YXyqB3WZ-e6bhZsqbQA)
 
  3. Stinger missiles:- Stinger missiles are the basic fireworks rocket missiles  which are 3/4-inch x 3-inches long. These should be parallel wound tubes with a wall-thickness between 1/8-inch and 1/4-inch. Skylighter TU1060 tubes were designed specifically for these motors for a reason: Their thinner walls mean this short rocket is carrying less dead weight and will fly higher.
+
+![fig-Stringer Missile](https://thumbs.worthpoint.com/zoom/images2/1/0308/11/topping-models-titan-missile-poster-display_1_222840ae5ea7cfb744d6f68e6241054a.jpg)
 
 5. Mini missile launcher
 
