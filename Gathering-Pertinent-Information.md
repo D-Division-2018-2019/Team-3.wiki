@@ -68,6 +68,8 @@ Images
 ![Image 1](https://goo.gl/images/NFvZyL)
 
 ![Image 2](https://goo.gl/images/tAJTGu)
+
+![Image 3](https://goo.gl/images/DM1Kc3)
 # some solutions
 
 1. The fetch-o-Matic ball launcher
