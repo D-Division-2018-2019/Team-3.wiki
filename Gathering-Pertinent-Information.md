@@ -45,21 +45,29 @@ man-portable missile is an explosive-carrying, self-propelled projectile fired a
 |1|Arduino UNO|AVR ATmega328 microcontroller||
 |2|DC motor|helps in rotational motion||
 |3|Rechargeable Battery|Electrochemistry||
-|4|PCB solder|||
+|4|PCB Rewith solder|||
 |5|PVC pipes|||
 |6|wheels|||
 |7|LED lights|||
+|8|Resistors|||
+|9|Jumper wires|||
+|9|Acrylic sheet|||
 
 ## * Cost  estimation
 
 |Sl.no|Material |price|
 |------|------------|-------|
-|1|Arduino UNO|700|
-|2|Rechargeable battery|300|
+|1|Arduino UNO|500|
+|2|Rechargeable battery 12V|320|
 |3|PVC pipes|400|
 |4|PCB solder|300|
 |5|Wheels|100|
-|||1800|
+|6|DC motors 30 rpm |520|
+|7|LED'S|10|
+|8|Jumper wires|100|
+|9|Acrylic sheets|400|
+||Total|2650|
+
 
 
 
