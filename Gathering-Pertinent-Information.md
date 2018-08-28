@@ -75,11 +75,11 @@ Printed circuit board is the most common name but may also be called “printed 
 
 ### IR sensor
 
-![fig-IR sensor](https://upload.wikimedia.org/wikipedia/commons/e/eb/IRsensor2.jpg)
+![fig-IR sensor[13]](https://upload.wikimedia.org/wikipedia/commons/e/eb/IRsensor2.jpg)
 
 * IR sensor which sense the object surroundings to it.
 * It also detects the temperature of the object.
-* These are used in many sensor based projects.
+* These are used in many sensor based projects.[12]
 
 ## * Existing solution to the problem
 
@@ -159,3 +159,4 @@ https://www.google.co.in/url?sa=t&source=web&rct=j&url=https://m.youtube.com/wat
 [5]https://learn.sparkfun.com/tutorials/pcb-basics
 [6]https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller
 [7]https://www.instructables.com/
+[12]https://www.electronicshub.org/ir-sensor/
