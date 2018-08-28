@@ -54,9 +54,9 @@ As the name suggests, this is a demonstration of one military application in whi
 
 
 
-It is the microcontroller board based on the ATMega328p.It has 14 digital input/output pins,6 analogs inputs , a 16 MHz quartz, USB connection,power jak.[3]
+It is the microcontroller board based on the ATMega328p.It has 14 digital input/output pins,6 analogs inputs , a 16 MHz quartz, USB connection,power jak.Arduino is a open source platform used for building electronic project.Arduino consists of both a physical programmable circuit board(microcontroller) and a peice of software or IDE(Integrated Development Environment).It is popular with people just starting out with electronics.Arduino does not need a seperate peice of hardware and it uses a simplified version of C++.The UNO is one of the more popular boards in the Arduino family and a great choices for begineers.[3]
 
-![Arduino](https://www.google.com/imgres?imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F71%2FArduino-uno-perspective-transparent.png&imgrefurl=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AArduino-uno-perspective-transparent.png&docid=wGgJzcTVL0gjOM&tbnid=xDiNQGp80gfwAM%3A&vet=10ahUKEwjCupulmY_dAhUFq48KHez1ABYQMwjiASgCMAI..i&w=2176&h=1915&bih=602&biw=1242&q=arduino&ved=0ahUKEwjCupulmY_dAhUFq48KHez1ABYQMwjiASgCMAI&iact=mrc&uact=8)
+
 
 ###  Rechargeable battary
 
@@ -85,6 +85,24 @@ the kids.And also they do not use the rechargeable battery.
 2.https://youtu.be/N7MK4p60rMw
 
 3.https://www.youtube.com/watch?v=Q_Ezlmnb5m4
+
+4.How Stinger Missiles Work | HowStuffWorks
+https://science.howstuffworks.com › Science › Military › Explosives
+
+5.Fetch-O-Matic — DIY How-to ~ automated ball launcher | DIY - toy ...
+https://www.pinterest.com/pin/13088655139709995/
+
+6.Ping Pong Ball Launcher by Jimmy Wu on Prezi
+https://prezi.com/axvzydgptwi5/ping-pong-ball-lWhat is the working principle of an anti-aircraft missile launcher ...
+https://www.quora.com/What-is-the-working-principle-of-an-anti-aircraft-missile-launcherauncher/
+
+7.What is the working principle of an anti-aircraft missile launcher ...
+https://www.quora.com/What-is-the-working-principle-of-an-anti-aircraft-missile-launcher
+
+8.Mini Missile launcher - YouTube
+https://www.youtube.com/watch?v=dmr-KLe5myE
+
+
 ## * some solutions
 
 ### 1. The fetch-o-Matic ball launcher
@@ -97,6 +115,7 @@ It will launch a tennis ball through air about 25 feet and roll on for another 2
 
 The machine was constructed using a pair of foam wheels and motors ,which is used to launch the ping pong ball.The balls are stored above the wheels in a cardboard tube and released by a mechanical flap when triggered.[2]
 
+![fig-Ping Pong ball launcher](https://cdn.thisiswhyimbroke.com/images/chain-reaction-ping-pong-game.jpg)
 
 
 ### 3. Anti- aircraft missile launcher
@@ -109,8 +128,9 @@ Toy anti aircraft missile launcher uses tactile switches that are wired to a cor
 
  ###  4. Stinger missiles
  Stinger missiles are the basic fireworks rocket missiles  which are 3/4-inch x 3-inches long. These should be parallel wound tubes with a wall-thickness between 1/8-inch and 1/4-inch. Skylighter TU1060 tubes were designed specifically for these motors for a reason: Their thinner walls mean this short rocket is carrying less dead weight and will fly higher.
+![fig-stinger missiles](https://upload.wikimedia.org/wikipedia/commons/9/9b/Stinger.jpg)
 
-![fig-Stringer Missile](https://thumbs.worthpoint.com/zoom/images2/1/0308/11/topping-models-titan-missile-poster-display_1_222840ae5ea7cfb744d6f68e6241054a.jpg)
+
 
 ### 5.  Mini missile launcher
 
