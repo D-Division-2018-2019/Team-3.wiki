@@ -57,7 +57,12 @@ https://goo.gl/images/DM1Kc3
 
 It will launch a tennis ball through air about 25 feet and roll on for another 20-30 feet. It runs on 12-18 V DC.[1]
 
+2. Ping pong ball launcher
+
+The machine was constructed using a pair of foam wheels and motors ,which is used to launch the ping pong ball.The balls are stored above the wheels in a cardboard tube and released by a mechanical flap when triggered.[2]
+
 
 * Reference
 
 [1]https://makezine.com/projects/make-31/fetch-o-matic/
+[2]https://hackaday.com/2012/02/02/rapid-fire-remote-controlled-ping-pong-ball-turret/
