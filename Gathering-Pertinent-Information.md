@@ -132,7 +132,8 @@ Toy anti aircraft missile launcher uses tactile switches that are wired to a cor
 
 ![fig-anti aircraft missile launcher](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfrOPlSaBfxRPKxjNerOnOJypLkRwGp67YXyqB3WZ-e6bhZsqbQA)
 
- ###  Stinger missiles:- Stinger missiles are the basic fireworks rocket missiles  which are 3/4-inch x 3-inches long. These should be parallel wound tubes with a wall-thickness between 1/8-inch and 1/4-inch. Skylighter TU1060 tubes were designed specifically for these motors for a reason: Their thinner walls mean this short rocket is carrying less dead weight and will fly higher.
+ ###  Stinger missiles
+ Stinger missiles are the basic fireworks rocket missiles  which are 3/4-inch x 3-inches long. These should be parallel wound tubes with a wall-thickness between 1/8-inch and 1/4-inch. Skylighter TU1060 tubes were designed specifically for these motors for a reason: Their thinner walls mean this short rocket is carrying less dead weight and will fly higher.
 
 ![fig-Stringer Missile](https://thumbs.worthpoint.com/zoom/images2/1/0308/11/topping-models-titan-missile-poster-display_1_222840ae5ea7cfb744d6f68e6241054a.jpg)
 
