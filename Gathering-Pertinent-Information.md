@@ -49,6 +49,11 @@ Some missiles may have additional propulsion from another source at launch; for 
 
 It is the microcontroller board based on the ATMega328p.It has 14 digital input/output pins,6 analogs inputs , a 16 MHz quartz, USB connection,power jak.[3]
 
+2. Rechargeable battary
+
+A rechargeable battery, storage battery, secondary cell, or accumulator is a type of electrical battery which can be charged, discharged into a load, and recharged many times, as opposed to a disposable or primary battery, which is supplied fully charged and discarded after use. It is composed of one or more electrochemical cells.[4]
+
+
 
  DIY projects
 
@@ -78,3 +83,4 @@ The machine was constructed using a pair of foam wheels and motors ,which is use
 [1]https://makezine.com/projects/make-31/fetch-o-matic/
 [2]https://hackaday.com/2012/02/02/rapid-fire-remote-controlled-ping-pong-ball-turret/
 [3]https://en.wikipedia.org/wiki/Arduino_Uno
+[4]https://en.wikipedia.org/wiki/Rechargeable_battery
