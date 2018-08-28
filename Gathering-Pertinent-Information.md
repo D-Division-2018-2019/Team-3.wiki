@@ -5,8 +5,8 @@
 As the name suggests, this is a demonstration of one military application in which the system automatically launches a missile when any object is detected and it comes within the range. In the actual system, there is microwave RADAR that detects any object and immediately fires the missile to shoot the target.
 
  It uses an ultrasonic sensor to detect any object. The sensor scans complete 360 degree circle by rotating continuously and when it detects any object that is within 2 feet (60 cm) range, it launches the missile. It is built using an AT89C51 microcontroller. It also uses LCD to display a different message as well as the distance of an object.
- Missile is a flying weapon has its own engine so that it can travel a long distance before exploding at the aimed place.
- 
+ Missile is a flying weapon has its own engine so that it can travel a long distance before exploding at the aimed place.[
+ [6]
 
 ## * Types of missile launcher
 
@@ -101,3 +101,4 @@ The machine was constructed using a pair of foam wheels and motors ,which is use
 [3]https://en.wikipedia.org/wiki/Arduino_Uno
 [4]https://en.wikipedia.org/wiki/Rechargeable_battery
 [5]https://learn.sparkfun.com/tutorials/pcb-basics
+[6]https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller
