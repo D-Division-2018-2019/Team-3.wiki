@@ -12,36 +12,6 @@ As the name suggests, this is a demonstration of one military application in whi
 
 ![fig-missile launcher toy](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS96SjqBrQgriG3fy59Uhw935s3gUDH6uSWvmpqy4KmfTEDtbb2)
 
-## * Types of missile launcher
-
-1. Air to Air Missiles:
-          An air-to-air missile (AAM) is a missile fired from an aircraft for the purpose of destroying another aircraft.
-
-![fig-Air Missile](http://archive.defense.gov/dodcmsshare/newsphoto/2006-08/060815-F-2171A-017.jpg)
-
- 2. Surface to Air Missiles:
-           A surface-to-air missile (SAM), or ground-to-air missile (GTAM), is a Radar or infrared guided missile designed to be launched from the ground to destroy aircraft or other missiles.
-
- ![fig-surface missile](https://upload.wikimedia.org/wikipedia/commons/c/c3/BOMARC_A_Surface-to-Air_Missile.jpg)
-
- 3. Defence Missiles:
-           Defence Missiles are designed  to shield an entire country against incoming missiles, such as intercontinental ballistic missile (ICBMs) or other ballistic missiles.
-
-![fig-Defence Missile](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTJqjcTdXnBqciffsluMwobJYaUcBdKaq28Qdh5yjsCd8pXX4mZw)
-
-
-  4.Submarine Launched Ballistic Missile: 
-      A submarine-launched ballistic missile (SLBM) is a ballistic missile capable of being launched from submarines.
-man-portable missile is an explosive-carrying, self-propelled projectile fired at a target, while being small enough to be carried by a single person and fired while held on one's shoulder. The word "missile" in this context is used in its original broad sense which encompasses all guided missiles and unguided rockets. In many instances, although not technically defining all shoulder-fired missiles, the name bazooka is used as an informal name regularly, although the actual Bazooka is a type of shoulder-fired unguided rocket launcher in its own right.
-
-![fig-Submarine Ballistic Missile](https://www.epa.gov/sites/production/files/styles/large/public/2015-10/stennis_small.jpg)
-
- 5.man-portable missile is an explosive-carrying, self-propelled projectile fired at a target, while being small enough to be carried by a single person and fired while held on one's shoulder. The word "missile" in this context is used in its original broad sense which encompasses all guided missiles and unguided rockets. In many instances, although not technically defining all shoulder-fired missiles, the name bazooka is used as an informal name regularly, although the actual Bazooka is a type of shoulder-fired unguided rocket launcher in its own right.
-
-![fig-Man Portable Missile](https://www.army.mil/e2/c/images/2017/05/26/479397/size0.jpg)
-
-
- 
 
 ## * Material collected
 
