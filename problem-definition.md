@@ -8,7 +8,7 @@
 
 |Sl.no|Question such as|This question helps the designer to|Answer for the question|
 |-----|----------------|-----------------------------------|-----------------------|
-|1.|What should be the height of the missile launcher?|Establish Client’s objective||
+|1.|Whether the missile launcher should be safe to use?|Establish Client’s objective||It should be safe to use|
 |2.|What should be the length of the missile launcher?|||
 |3.|Whether it should be portable?||It should be portable.|
 |4.|How missile launcher to be controlled?||It should be controlled automatically|
