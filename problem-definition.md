@@ -2,9 +2,9 @@
 
 1.Designers: Ayesha,Sourabh,Srivatsa,Sumukh
 
-2.Client:Madhu Asundi mam
+2.Client:Madhu Asundi 
 
-3.Users:
+3.Users:kids
 
 |Sl.no|Question such as|This question helps the designer to|Answer for the question|
 |-----|----------------|-----------------------------------|-----------------------|
