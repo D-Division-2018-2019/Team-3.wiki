@@ -8,7 +8,7 @@
 
 |Sl.no|Question such as|This question helps the designer to|Answer for the question|
 |-----|----------------|-----------------------------------|-----------------------|
-|1.|Whether the missile launcher should be safe to use?|Establish Client’s objective||It should be safe to use|
+|1.|Whether the missile launcher should be safe to use?|Establish Client’s objective|It should be safe to use|
 |2.|What should be the length of the missile launcher?|||
 |3.|Whether it should be portable?||It should be portable.|
 |4.|How missile launcher to be controlled?||It should be controlled automatically|
@@ -19,14 +19,14 @@
 |9.|What type os motion it should performe?|Establish function| It should perform   rotational as well as translation motion|
 |10.|Whether it sense the object near to it?||It should sense the object near by it|
 
-## * Client’s objective
+### Client’s objective
 
 1.	It should be automatic to control.
 2.	It should be safe to use.
 3.	It should travel some distance.
 4.	It should be portable.
 
-## * Pair-wise comparison chart(PCC)
+### Pair-wise comparison chart(PCC)
 
 |objectives|Automatic|Safe to use|perform motion on ground |Portable|Score|
 |----------|---------|-----------|---------------|--------|-----|
@@ -35,33 +35,33 @@
 |Perform motion on ground|0|0|*****|0|0|
 |Portable|0|0|1|*****|1|
 
-## * Rank the objective in order of decreasing value of importance and the list is
+### Rank the objective in order of decreasing value of importance and the list is
 
 1.	Safe to use.
 2.	Automatic.
 3.	Portable.
 4.	Motion on ground.
 
-## * Problem definition-1
+### Problem definition-1
 
 Design the missile launcher which should be safe to use ,automatic,portable and should some distance,perform motion the ground.
 
-## * Constraints
+### Constraints
 
 1.	It should cost less than 4000/-.
 2.	It should launch four missile.
 3.	It should weight maximum of 600-800 gm.
 
-## * Problem definition-2
+### Problem definition-2
 
 Design the missile launcher which should be safe to use ,automatic,portable,and should travel some distance .It should cost less the 4000/-,launch four missile and should weight maximum of 600-800gm.
 
-## * Establish the functions
+### Establish the functions
 
 1.	It should sense object near to it 
 2.	It should perform rotational and translation motion.
 
-## * Problem definition-3
+### Problem definition-3
 
 Design the missile launcher which should be safe to use , automatic, portable and should travel some distance. It should cost less than  4000/-,launch four missile and should weight maximum of 600-800gm. It should sense the object near to it.
 
