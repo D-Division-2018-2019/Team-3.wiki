@@ -101,6 +101,7 @@ The machine was constructed using a pair of foam wheels and motors ,which is use
 
 This missile launcher is specially used as toy for  kids.  There are setups done in PVC pipes for ignition of the rocket launched. The material used for the body of the launcher is made of wood.
 The left right movement is done with the help of DC motor. 
+Toy anti aircraft missile launcher uses tactile switches that are wired to a corresponding metals. These metals are bolts or typical screws that are tapped to a small scale springs (both sides of the spring)  and it heats up after closing the switch. This setup on wirings, bolts, and springs are used particularly for the ignition process of the rocket that filled into the PVC pipes or the barrel of this toy anti aircraft missile launcher
 
 
 ## * Reference
