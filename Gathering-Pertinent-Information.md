@@ -58,7 +58,7 @@ It is the microcontroller board based on the ATMega328p.It has 14 digital input/
 
 
 
-###  Rechargeable battary
+###  Rechargable battery
 
 
 A rechargeable battery, storage battery, secondary cell, or accumulator is a type of electrical battery which can be charged, discharged into a load, and recharged many times, as opposed to a disposable or primary battery, which is supplied fully charged and discarded after use. It is composed of one or more electrochemical cells.[4]
@@ -78,7 +78,7 @@ They are made up of plastic material and are not automatic to control,which does
 the kids.And also they do not use the rechargeable battery.
 
 
-## *  DIY projects
+## *  DIY projects:
 
 1. https://youtu.be/HmSlP_JvInQ
 
