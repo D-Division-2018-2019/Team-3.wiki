@@ -44,7 +44,7 @@
 
 ## * Problem definition-1
 
-Design the missile launcher which should be safe to use ,automatic,portable and should some distance.
+Design the missile launcher which should be safe to use ,automatic,portable and should some distance,perform motion the ground.
 
 ## * Constraints
 
