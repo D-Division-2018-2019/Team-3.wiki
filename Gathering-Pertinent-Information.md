@@ -58,7 +58,6 @@ A rechargeable battery, storage battery, secondary cell, or accumulator is a typ
 Printed circuit board is the most common name but may also be called “printed wiring boards” or “printed wiring cards”.[5]
 
 
-
  DIY projects
 
 1. https://youtu.be/HmSlP_JvInQ
@@ -66,11 +65,7 @@ Printed circuit board is the most common name but may also be called “printed 
 2.https://youtu.be/N7MK4p60rMw
 
 Images
-
-https://goo.gl/images/Qg5XKp
-https://goo.gl/images/NFvZyL
-https://goo.gl/images/tAJTGu
-https://goo.gl/images/DM1Kc3
+![Image 1](https://goo.gl/images/NFvZyL)
 # some solutions
 
 1. The fetch-o-Matic ball launcher
