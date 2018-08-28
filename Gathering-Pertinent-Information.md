@@ -139,6 +139,8 @@ Toy anti aircraft missile launcher uses tactile switches that are wired to a cor
 
 ###  Mini missile launcher
 
+![fig-Mini missile launcher](https://upload.wikimedia.org/wikipedia/commons/1/11/FCS-MULE-ARV-2007.jpg)
+
 https://www.google.co.in/url?sa=t&source=web&rct=j&url=https://m.youtube.com/watch%3Fv%3DQ_Ezlmnb5m4&ved=2ahUKEwjGyLbM9I_dAhUINo8KHZYIDH4QtwIwDnoECAAQAQ&usg=AOvVaw0o0-d8OOQhOrJ4dr0tAV8p
 
 
