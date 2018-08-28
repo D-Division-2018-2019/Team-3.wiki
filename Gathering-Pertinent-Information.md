@@ -8,6 +8,8 @@ As the name suggests, this is a demonstration of one military application in whi
  Missile is a flying weapon has its own engine so that it can travel a long distance before exploding at the aimed place.[
  [6]
 
+![fig-Missile toy](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz3hCdxaEkLcNB_PIlQPzevKO9Q2KHvbBjpMV5NZFokg7SwEt5Kw)
+
 ## * Types of missile launcher
 
 1. Air to Air Missiles:
