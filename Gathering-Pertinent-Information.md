@@ -47,7 +47,7 @@ Some missiles may have additional propulsion from another source at launch; for 
 
 1. Arduino
 
-It is the microcontroller board based on the ATMega328p.It has 14 digital input/output pins,6 analogs inputs , a 16 MHz quartz, USB connection,power jak.
+It is the microcontroller board based on the ATMega328p.It has 14 digital input/output pins,6 analogs inputs , a 16 MHz quartz, USB connection,power jak.[3]
 
 
  DIY projects
@@ -77,3 +77,4 @@ The machine was constructed using a pair of foam wheels and motors ,which is use
 
 [1]https://makezine.com/projects/make-31/fetch-o-matic/
 [2]https://hackaday.com/2012/02/02/rapid-fire-remote-controlled-ping-pong-ball-turret/
+[3]https://en.wikipedia.org/wiki/Arduino_Uno
