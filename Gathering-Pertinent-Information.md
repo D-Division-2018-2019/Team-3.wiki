@@ -78,7 +78,7 @@ man-portable missile is an explosive-carrying, self-propelled projectile fired a
 
 ## * Material information
 
-1. Arduino
+1.###  Arduino
 
 ![fig-Arduino](https://upload.wikimedia.org/wikipedia/commons/7/71/Arduino-uno-perspective-transparent.png)
 
@@ -88,14 +88,14 @@ It is the microcontroller board based on the ATMega328p.It has 14 digital input/
 
 ![Arduino](https://www.google.com/imgres?imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F71%2FArduino-uno-perspective-transparent.png&imgrefurl=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AArduino-uno-perspective-transparent.png&docid=wGgJzcTVL0gjOM&tbnid=xDiNQGp80gfwAM%3A&vet=10ahUKEwjCupulmY_dAhUFq48KHez1ABYQMwjiASgCMAI..i&w=2176&h=1915&bih=602&biw=1242&q=arduino&ved=0ahUKEwjCupulmY_dAhUFq48KHez1ABYQMwjiASgCMAI&iact=mrc&uact=8)
 
-2. Rechargeable battary
+2.### Rechargeable battary
 
 
 A rechargeable battery, storage battery, secondary cell, or accumulator is a type of electrical battery which can be charged, discharged into a load, and recharged many times, as opposed to a disposable or primary battery, which is supplied fully charged and discarded after use. It is composed of one or more electrochemical cells.[4]
 
 ![fig-Rechargeable Battery](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThm6WyxtL0EM4I2KHC7-MfPsjphC-NgxQ3y_vnV59jKxNkfhSw)
 
-3. PCB solder
+3.### PCB solder
 
 Printed circuit board is the most common name but may also be called “printed wiring boards” or “printed wiring cards”.It is a board that has lines and pads that connect various points together there are traces that electrically connect the various connectors and components to each other.A pcb allows signals and power to be routed between physical devices.[5]
 
@@ -111,15 +111,15 @@ Printed circuit board is the most common name but may also be called “printed 
 3.https://www.youtube.com/watch?v=Q_Ezlmnb5m4
 ## * some solutions
 
-1. The fetch-o-Matic ball launcher
+1.### The fetch-o-Matic ball launcher
 
 It will launch a tennis ball through air about 25 feet and roll on for another 20-30 feet. It runs on 12-18 V DC.[1]
 
-2. Ping pong ball launcher
+2.### Ping pong ball launcher
 
 The machine was constructed using a pair of foam wheels and motors ,which is used to launch the ping pong ball.The balls are stored above the wheels in a cardboard tube and released by a mechanical flap when triggered.[2]
 
-3. Anti- aircraft missile launcher
+3.### Anti- aircraft missile launcher
 
 This missile launcher is specially used as toy for  kids.  There are setups done in PVC pipes for ignition of the rocket launched. The material used for the body of the launcher is made of wood.
 The left right movement is done with the help of DC motor. 
@@ -127,11 +127,11 @@ Toy anti aircraft missile launcher uses tactile switches that are wired to a cor
 
 ![fig-anti aircraft missile launcher](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfrOPlSaBfxRPKxjNerOnOJypLkRwGp67YXyqB3WZ-e6bhZsqbQA)
 
- 3. Stinger missiles:- Stinger missiles are the basic fireworks rocket missiles  which are 3/4-inch x 3-inches long. These should be parallel wound tubes with a wall-thickness between 1/8-inch and 1/4-inch. Skylighter TU1060 tubes were designed specifically for these motors for a reason: Their thinner walls mean this short rocket is carrying less dead weight and will fly higher.
+ 4.### Stinger missiles:- Stinger missiles are the basic fireworks rocket missiles  which are 3/4-inch x 3-inches long. These should be parallel wound tubes with a wall-thickness between 1/8-inch and 1/4-inch. Skylighter TU1060 tubes were designed specifically for these motors for a reason: Their thinner walls mean this short rocket is carrying less dead weight and will fly higher.
 
 ![fig-Stringer Missile](https://thumbs.worthpoint.com/zoom/images2/1/0308/11/topping-models-titan-missile-poster-display_1_222840ae5ea7cfb744d6f68e6241054a.jpg)
 
-5. Mini missile launcher
+5.### Mini missile launcher
 
 https://www.google.co.in/url?sa=t&source=web&rct=j&url=https://m.youtube.com/watch%3Fv%3DQ_Ezlmnb5m4&ved=2ahUKEwjGyLbM9I_dAhUINo8KHZYIDH4QtwIwDnoECAAQAQ&usg=AOvVaw0o0-d8OOQhOrJ4dr0tAV8p
 
