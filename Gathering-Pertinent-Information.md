@@ -39,7 +39,7 @@ When the circuit is given power the initial message displayed on LCD as automati
  
 • Immediately after this, the microcontroller rotates 2nd DC motor one revolution to trigger the missile. DC motor triggers the missile and missile is launched within 2 seconds. The message is displayed on LCD as- Missile Launched.........   
  
-• Once again lower DC motor starts rotating CW-CCW to detect a new object and above process continues.   
+• Once again lower DC motor starts rotating CW-CCW to detect a new object and above process continues.   [7]
  
 
 
@@ -120,3 +120,4 @@ The machine was constructed using a pair of foam wheels and motors ,which is use
 [4]https://en.wikipedia.org/wiki/Rechargeable_battery
 [5]https://learn.sparkfun.com/tutorials/pcb-basics
 [6]https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller
+[7]https://www.instructables.com/
