@@ -53,6 +53,10 @@ It is the microcontroller board based on the ATMega328p.It has 14 digital input/
 
 A rechargeable battery, storage battery, secondary cell, or accumulator is a type of electrical battery which can be charged, discharged into a load, and recharged many times, as opposed to a disposable or primary battery, which is supplied fully charged and discarded after use. It is composed of one or more electrochemical cells.[4]
 
+3. PCB solder
+
+Printed circuit board is the most common name but may also be called “printed wiring boards” or “printed wiring cards”.[5]
+
 
 
  DIY projects
@@ -84,3 +88,4 @@ The machine was constructed using a pair of foam wheels and motors ,which is use
 [2]https://hackaday.com/2012/02/02/rapid-fire-remote-controlled-ping-pong-ball-turret/
 [3]https://en.wikipedia.org/wiki/Arduino_Uno
 [4]https://en.wikipedia.org/wiki/Rechargeable_battery
+[5]https://learn.sparkfun.com/tutorials/pcb-basics
