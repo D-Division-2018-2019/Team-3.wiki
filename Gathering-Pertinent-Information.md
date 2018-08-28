@@ -16,19 +16,24 @@ As the name suggests, this is a demonstration of one military application in whi
 
 1. Air to Air Missiles:
           An air-to-air missile (AAM) is a missile fired from an aircraft for the purpose of destroying another aircraft.
+![fig-Air Missile](http://archive.defense.gov/dodcmsshare/newsphoto/2006-08/060815-F-2171A-017.jpg)
 
  2. Surface to Air Missiles:
-           A surface-to-air missile (SAM), or ground-to-air missile (GTAM), is a missile designed to be launched from the ground to destroy aircraft or other missiles
-![surface missile](https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Russian_surface-to-air_missile_system_S-75_Dvina.JPG/1200px-Russian_surface-to-air_missile_system_S-75_Dvina.JPG)
+           A surface-to-air missile (SAM), or ground-to-air missile (GTAM), is a Radar or infrared guided missile designed to be launched from the ground to destroy aircraft or other missiles.
+ ![fig-surface missile](https://upload.wikimedia.org/wikipedia/commons/c/c3/BOMARC_A_Surface-to-Air_Missile.jpg)
 
  3. Defence Missiles:
            Defence Missiles are designed  to shield an entire country against incoming missiles, such as intercontinental ballistic missile (ICBMs) or other ballistic missiles.
+![fig-Defence Missile](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTJqjcTdXnBqciffsluMwobJYaUcBdKaq28Qdh5yjsCd8pXX4mZw)
+
 
   4.Submarine Launched Ballistic Missile: 
       A submarine-launched ballistic missile (SLBM) is a ballistic missile capable of being launched from submarines.
 man-portable missile is an explosive-carrying, self-propelled projectile fired at a target, while being small enough to be carried by a single person and fired while held on one's shoulder. The word "missile" in this context is used in its original broad sense which encompasses all guided missiles and unguided rockets. In many instances, although not technically defining all shoulder-fired missiles, the name bazooka is used as an informal name regularly, although the actual Bazooka is a type of shoulder-fired unguided rocket launcher in its own right.
+![fig-Submarine Ballistic Missile](https://www.epa.gov/sites/production/files/styles/large/public/2015-10/stennis_small.jpg)
 
  5.man-portable missile is an explosive-carrying, self-propelled projectile fired at a target, while being small enough to be carried by a single person and fired while held on one's shoulder. The word "missile" in this context is used in its original broad sense which encompasses all guided missiles and unguided rockets. In many instances, although not technically defining all shoulder-fired missiles, the name bazooka is used as an informal name regularly, although the actual Bazooka is a type of shoulder-fired unguided rocket launcher in its own right.
+![fig-Man Portable Missile](https://www.army.mil/e2/c/images/2017/05/26/479397/size0.jpg)
 
 
  
@@ -78,7 +83,8 @@ A rechargeable battery, storage battery, secondary cell, or accumulator is a typ
 
 3. PCB solder
 
-Printed circuit board is the most common name but may also be called “printed wiring boards” or “printed wiring cards”.[5]
+Printed circuit board is the most common name but may also be called “printed wiring boards” or “printed wiring cards”.It is a board that has lines and pads that connect various points together there are traces that electrically connect the various connectors and components to each other.A pcb allows signals and power to be routed between physical devices.[5]
+![fig-PCB solder](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHHGHb_TN0Onz7uePD1-mN8u6P5ogRTd_mk_xHCL8ItxPG3UQn1w)
 
 
 ## *  DIY projects
