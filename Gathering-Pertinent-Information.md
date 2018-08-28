@@ -5,7 +5,8 @@
 As the name suggests, this is a demonstration of one military application in which the system automatically launches a missile when any object is detected and it comes within the range. In the actual system, there is microwave RADAR that detects any object and immediately fires the missile to shoot the target.
 
  It uses an ultrasonic sensor to detect any object. The sensor scans complete 360 degree circle by rotating continuously and when it detects any object that is within 2 feet (60 cm) range, it launches the missile. It is built using an AT89C51 microcontroller. It also uses LCD to display a different message as well as the distance of an object.
- Missile is a flying weapon has its own engine so that it can travel a long distance before exploding at the aimed place. 
+ Missile is a flying weapon has its own engine so that it can travel a long distance before exploding at the aimed place.
+ 
 
 * Types of missile launcher
 
@@ -55,6 +56,7 @@ https://goo.gl/images/DM1Kc3
 1. The fetch-o-Matic ball launcher
 
 It will launch a tennis ball through air about 25 feet and roll on for another 20-30 feet. It runs on 12-18 V DC.[1]
+
 
 * Reference
 
