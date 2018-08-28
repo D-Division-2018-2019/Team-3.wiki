@@ -43,10 +43,17 @@ Some missiles may have additional propulsion from another source at launch; for 
 |6|wheels|||
 |7|LED lights|||
 
+* Material information
+
+1. Arduino
+
+It is the microcontroller board based on the ATMega328p.It has 14 digital input/output pins,6 analogs inputs , a 16 MHz quartz, USB connection,power jak.
+
 
  DIY projects
 
 1. https://youtu.be/HmSlP_JvInQ
+
 2.https://youtu.be/N7MK4p60rMw
 
 Images
