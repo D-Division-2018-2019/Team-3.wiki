@@ -43,6 +43,18 @@ Some missiles may have additional propulsion from another source at launch; for 
 |6|wheels|||
 |7|LED lights|||
 
+•	Cost  estimation
+
+|Sl.no|Material |price|
+|------|------------|-------|
+|1|Arduino UNO|700|
+|2|Rechargeable battery|300|
+|3|PVC pipes|400|
+|4|PCB solder|300|
+|5|Wheels|100|
+
+
+
 * Material information
 
 1. Arduino
