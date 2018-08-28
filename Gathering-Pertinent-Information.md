@@ -111,20 +111,20 @@ Printed circuit board is the most common name but may also be called “printed 
 3.https://www.youtube.com/watch?v=Q_Ezlmnb5m4
 ## * some solutions
 
-###  The fetch-o-Matic ball launcher
+### 1. The fetch-o-Matic ball launcher
 
 It will launch a tennis ball through air about 25 feet and roll on for another 20-30 feet. It runs on 12-18 V DC.[1]
 
 ![fig-fetch-o-matic ball launcher](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3cafs5kW0l_qVepBc4gQjwtjC6ED74vjFECoq1-u7CoZfIoGN)
 
- ### Ping pong ball launcher
+ ### 2. Ping pong ball launcher
 
 The machine was constructed using a pair of foam wheels and motors ,which is used to launch the ping pong ball.The balls are stored above the wheels in a cardboard tube and released by a mechanical flap when triggered.[2]
 
 ![fig-Ping Pong ball launcher](https://cdn.thisiswhyimbroke.com/images/chain-reaction-ping-pong-game.jpg)
 
 
-###  Anti- aircraft missile launcher
+### 3. Anti- aircraft missile launcher
 
 This missile launcher is specially used as toy for  kids.  There are setups done in PVC pipes for ignition of the rocket launched. The material used for the body of the launcher is made of wood.
 The left right movement is done with the help of DC motor. 
@@ -132,12 +132,12 @@ Toy anti aircraft missile launcher uses tactile switches that are wired to a cor
 
 ![fig-anti aircraft missile launcher](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfrOPlSaBfxRPKxjNerOnOJypLkRwGp67YXyqB3WZ-e6bhZsqbQA)
 
- ###  Stinger missiles
+ ###  4. Stinger missiles
  Stinger missiles are the basic fireworks rocket missiles  which are 3/4-inch x 3-inches long. These should be parallel wound tubes with a wall-thickness between 1/8-inch and 1/4-inch. Skylighter TU1060 tubes were designed specifically for these motors for a reason: Their thinner walls mean this short rocket is carrying less dead weight and will fly higher.
 
 ![fig-Stringer Missile](https://thumbs.worthpoint.com/zoom/images2/1/0308/11/topping-models-titan-missile-poster-display_1_222840ae5ea7cfb744d6f68e6241054a.jpg)
 
-###  Mini missile launcher
+### 5.  Mini missile launcher
 
 ![fig-Mini missile launcher](https://upload.wikimedia.org/wikipedia/commons/1/11/FCS-MULE-ARV-2007.jpg)
 
