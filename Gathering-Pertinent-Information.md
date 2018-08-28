@@ -50,3 +50,12 @@ https://goo.gl/images/Qg5XKp
 https://goo.gl/images/NFvZyL
 https://goo.gl/images/tAJTGu
 https://goo.gl/images/DM1Kc3
+# some solutions
+
+1. The fetch-o-Matic ball launcher
+
+It will launch a tennis ball through air about 25 feet and roll on for another 20-30 feet. It runs on 12-18 V DC.[1]
+
+* Reference
+
+[1]https://makezine.com/projects/make-31/fetch-o-matic/
