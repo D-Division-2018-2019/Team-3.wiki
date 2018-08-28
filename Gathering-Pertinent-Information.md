@@ -31,13 +31,17 @@ Missiles are powered by an engine, generally either a type of rocket engine or j
 
 Some missiles may have additional propulsion from another source at launch; for example, the V1 was launched by a catapult, and the MGM-51 Shillelagh was fired out of a tank gun (using a smaller charge than would be used for a shell).
 
-# Components collected
+# Material collected
 
 |Sl.No.|Components|Mechanism principle identified|Links|
 |------|----------|------------------------------|-----|
 |1|Arduino UNO|AVR ATmega328 microcontroller||
 |2|DC motor|helps in rotational motion||
 |3|Rechargeable Battery|Electrochemistry||
+|4|PCB solder|||
+|5|PVC pipes|||
+|6|wheels|||
+|7|LED lights|||
 
 
  DIY projects
