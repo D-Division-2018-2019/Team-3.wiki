@@ -119,6 +119,9 @@ It will launch a tennis ball through air about 25 feet and roll on for another 2
 
 The machine was constructed using a pair of foam wheels and motors ,which is used to launch the ping pong ball.The balls are stored above the wheels in a cardboard tube and released by a mechanical flap when triggered.[2]
 
+![fig-Ping Pong ball launcher](https://cdn.thisiswhyimbroke.com/images/chain-reaction-ping-pong-game.jpg)
+
+
 3.### Anti- aircraft missile launcher
 
 This missile launcher is specially used as toy for  kids.  There are setups done in PVC pipes for ignition of the rocket launched. The material used for the body of the launcher is made of wood.
