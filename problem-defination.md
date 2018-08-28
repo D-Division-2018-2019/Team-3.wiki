@@ -1,6 +1,6 @@
 # Problem definition
 
-1.Designers: Sourabh, Ayesha, Sumukh, Srivatsa
+1.Designers: Ayesha,Sourabh,Srivatsa,Sumukh
 
 2.Client:Madhu Asundi mam
 
