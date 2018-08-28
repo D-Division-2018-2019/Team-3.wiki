@@ -115,6 +115,8 @@ Printed circuit board is the most common name but may also be called “printed 
 
 It will launch a tennis ball through air about 25 feet and roll on for another 20-30 feet. It runs on 12-18 V DC.[1]
 
+![fig-fetch-o-matic ball launcher](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3cafs5kW0l_qVepBc4gQjwtjC6ED74vjFECoq1-u7CoZfIoGN)
+
 2.### Ping pong ball launcher
 
 The machine was constructed using a pair of foam wheels and motors ,which is used to launch the ping pong ball.The balls are stored above the wheels in a cardboard tube and released by a mechanical flap when triggered.[2]
