@@ -66,6 +66,8 @@ Printed circuit board is the most common name but may also be called “printed 
 
 Images
 ![Image 1](https://goo.gl/images/NFvZyL)
+
+![Image 2](https://goo.gl/images/tAJTGu)
 # some solutions
 
 1. The fetch-o-Matic ball launcher
