@@ -110,11 +110,11 @@ This missile launcher is specially used as toy for  kids.  There are setups done
 The left right movement is done with the help of DC motor. 
 Toy anti aircraft missile launcher uses tactile switches that are wired to a corresponding metals. These metals are bolts or typical screws that are tapped to a small scale springs (both sides of the spring)  and it heats up after closing the switch. This setup on wirings, bolts, and springs are used particularly for the ignition process of the rocket that filled into the PVC pipes or the barrel of this toy anti aircraft missile launcher.
 
-4) Stinger missiles :- 
-Standard one-pound stinger missile tubes are 3/4-inch ID x 3-inches long. These should be parallel wound tubes with a wall-thickness between 1/8-inch and 1/4-inch. Skylighter TU1060 tubes were designed specifically for these motors for a reason: Their thinner walls mean this short rocket is carrying less dead weight and will fly higher.
-
-
 ![fig-anti aircraft missile launcher](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfrOPlSaBfxRPKxjNerOnOJypLkRwGp67YXyqB3WZ-e6bhZsqbQA)
+
+Stinger missiles:- Standard one-pound stinger missile tubes are 3/4-inch ID x 3-inches long. These should be parallel wound tubes with a wall-thickness between 1/8-inch and 1/4-inch. Skylighter TU1060 tubes were designed specifically for these motors for a reason: Their thinner walls mean this short rocket is carrying less dead weight and will fly higher.
+
+
 
 ## * Reference
 
