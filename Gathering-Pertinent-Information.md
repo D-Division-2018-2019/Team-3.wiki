@@ -25,7 +25,7 @@ As the name suggests, this is a demonstration of one military application in whi
 |6|wheels|||
 |7|LED lights|||
 |8|Resistors|||
-|9|Jumper wires|||
+|9|Jumper wires|Interconnect the components||
 |10|Acrylic sheet|||
 |11|IR sensor|sense the surrounding objects|https://www.electronicshub.org/ir-sensor/|
 
