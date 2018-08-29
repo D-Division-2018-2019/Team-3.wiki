@@ -14,7 +14,7 @@
 |4.|How missile launcher to be controlled?||It should be controlled automatically|
 |5.|Whether it should move on the ground?||It should move on the ground| 
 |6.|What should be the cost of missile launcher?|Identify constraints|It should cost less then 4000/-|
-|7.|How much missile it should launch?||It should launch at least  one missile|
+|7.|How many missile it should launch?||It should launch at least  one missile|
 |8.|what should be the maximum weight of missile launcher?||It should weight less then 800gm|
 |9.|What type os motion it should performe?|Establish function| It should perform   rotational as well as translation motion|
 |10.|Whether it sense the object near to it?||It should sense the object near by it|
