@@ -22,7 +22,7 @@ As the name suggests, this is a demonstration of one military application in whi
 |3|Rechargeable Battery|Electrochemistry|https://www.google.co.in/url?sa=t&source=web&rct=j&url=https://en.m.wikipedia.org/wiki/Rechargeable_battery&ved=2ahUKEwiEsfWpkpHdAhWLMo8KHWUjBIUQFjAOegQIBBAB&usg=AOvVaw0wsMx6wZBT_p2E-02rDTYb|
 |4|PCB solder|||
 |5|PVC pipes|||
-|6|wheels|||
+|6|wheels|For motion||
 |7|LED lights|||
 |8|Resistors|||
 |9|Jumper wires|Interconnect the components||
