@@ -1,5 +1,9 @@
 ## Conceptual Design
 
+### Problem defination
+
+
+
 ### Black Box
 
 
@@ -52,7 +56,7 @@ and takes the missiles|
 |Charging the battery||
 
 
-•### 	Morphological chart
+### 	Morphological chart
 
 
 | SL no. |Function| Mean1| Mean2| Mean3| Mean4| Mean5|
@@ -62,6 +66,7 @@ and takes the missiles|
 | 3.| Command for movement of the missile launcher| Using  remote| Using joy stick| Gyroscope sensor| Lever| voice controlling|
 |4.| Basement of launcher| Wheels and square like shape| Wagon wheels | omni wheels  |
 | 5.|Charging the battery| Removing the battery and charging | Directly connecting charger to the launcher|||
+
 
 ![img_20180907_121231](https://user-images.githubusercontent.com/42504509/45203009-5f649300-b298-11e8-9c55-34ab294f5f61.jpg)
 
