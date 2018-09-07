@@ -60,6 +60,11 @@ Design the missile launcher which should be safe to use ,automatic,portable and 
 |-----------|-----------------|
 |Charging the battery||
 
+### Glass box
+
+![screenshot 6](https://user-images.githubusercontent.com/42504509/45234548-e7dc3700-b28a-11e8-82c8-667d67b95d43.png)
+
+
 
 ### 	Morphological chart
 
