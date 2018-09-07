@@ -9,15 +9,17 @@
 |Sl.no|Question such as|This question helps the designer to|Answer for the question|
 |-----|----------------|-----------------------------------|-----------------------|
 |1.|Whether the missile launcher should be safe to use?|Establish Client’s objective|It should be safe to use|
-|2.|What should be the length of the missile launcher?|||
-|3.|Whether it should be portable?||It should be portable.|
-|4.|How missile launcher to be controlled?||It should be controlled automatically|
-|5.|Whether it should move on the ground?||It should move on the ground| 
-|6.|What should be the cost of missile launcher?|Identify constraints|It should cost less then 4000/-|
-|7.|How many missile it should launch?||It should launch at least  one missile|
-|8.|what should be the maximum weight of missile launcher?||It should weight less then 800gm|
-|9.|What type os motion it should performe?|Establish function| It should perform   rotational as well as translation motion|
-|10.|Whether it sense the object near to it?||It should sense the object near by it|
+|2.|Whether it should be portable?||It should be portable.|
+|3.|How missile launcher to be controlled?||It should be controlled automatically|
+|4.|Whether it should move on the ground?||It should move on the ground|  
+|5.|What should be the cost of missile launcher?|Identify constraints|It should cost less then 4000/-|
+|6.| What should be the length of the missile launcher?||It should be 20 cm in length|
+|7.|What should be the height of the missile launcher?||It should be 15 cm in height|
+|8.|How many missile it should launch?||It should launch at least  one missile|
+|9.|what should be the maximum weight of missile launcher?||It should weight less then 800gm|
+|10.|Whether it should indicate the completion of the task?  |Establish function| It should indicate.|
+|11.|Whether it sense the object near to it?||It should sense the object near by it|
+|12.|Whether missile should travel some distance?||Yes,it should travel some distance.|
 
 ### Client’s objective
 
