@@ -18,7 +18,7 @@
 |8.|How many missile it should launch?||It should launch at least  one missile|
 |9.|what should be the maximum weight of missile launcher?||It should weight less then 800gm|
 |10.|Whether it should indicate the completion of the task?  |Establish function| It should indicate.|
-|11.|Whether it sense the object near to it?||It should sense the object near by it|
+|11.|Whether it should sense the object near to it?||It should sense the object near by it|
 |12.|Whether missile should travel some distance?||Yes,it should travel some distance.|
 
 ### Client’s objective
