@@ -56,6 +56,8 @@ fig[2] Rocket launcher
 
 ![fig-Arduino](https://upload.wikimedia.org/wikipedia/commons/7/71/Arduino-uno-perspective-transparent.png)
 
+fig[3] Arduino Uno
+
 
 
 It is the microcontroller board based on the ATMega328p.It has 14 digital input/output pins,6 analogs inputs , a 16 MHz quartz, USB connection,power jak.Arduino is a open source platform used for building electronic project.Arduino consists of both a physical programmable circuit board(microcontroller) and a peice of software or IDE(Integrated Development Environment).It is popular with people just starting out with electronics.Arduino does not need a seperate peice of hardware and it uses a simplified version of C++.The UNO is one of the more popular boards in the Arduino family and a great choices for begineers.[3]
@@ -165,3 +167,4 @@ https://www.google.co.in/url?sa=t&source=web&rct=j&url=https://m.youtube.com/wat
 
 ## * Image Citation
 [2]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS96SjqBrQgriG3fy59Uhw935s3gUDH6uSWvmpqy4KmfTEDtbb2
+[3](https://upload.wikimedia.org/wikipedia/commons/7/71/Arduino-uno-perspective-transparent.png)
