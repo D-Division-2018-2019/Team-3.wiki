@@ -38,7 +38,7 @@ Design the missile launcher which should be safe to use ,automatic,portable and 
 
 |User action| Machine response|
 |---------------|-------------------------|
-|a. Set the target||
+|a. Setting the target |sets the target|
 |b.Command the missile launcher to launch the missile| It accepts the command and launches the missile|
 
 
@@ -47,7 +47,10 @@ Design the missile launcher which should be safe to use ,automatic,portable and 
 
 |User action| Machine response|
 |---------------|-------------------------|
-|Command the missile launcher  to move and make movement| Accepts the command and moves straight, turns left, turns right and also movement of launching unit|
+|Command the launcher to turn left|It performs the action| 
+|command the launcher to turn right|It performs the action|
+|Command the launcher to move straight|It performs the action|
+|Command the launcher to rotate the launching unit|It performs the action|
 
 
 ### 5.	Charging the battery
