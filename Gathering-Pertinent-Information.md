@@ -12,6 +12,8 @@ As the name suggests, this is a demonstration of one military application in whi
 
 ![fig-missile launcher toy](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS96SjqBrQgriG3fy59Uhw935s3gUDH6uSWvmpqy4KmfTEDtbb2)
 
+fig[2] Rocket launcher
+
 
 ## * Material collected
 
@@ -160,3 +162,6 @@ https://www.google.co.in/url?sa=t&source=web&rct=j&url=https://m.youtube.com/wat
 [6]https://www.engineersgarage.com/contribution/automatic-missile-launcher-angle-controller
 [7]https://www.instructables.com/
 [12]https://www.electronicshub.org/ir-sensor/
+
+## * Image Citation
+[2]:https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS96SjqBrQgriG3fy59Uhw935s3gUDH6uSWvmpqy4KmfTEDtbb2
