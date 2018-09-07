@@ -79,9 +79,13 @@ Printed circuit board is the most common name but may also be called “printed 
 
 ![fig-PCB solder](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHHGHb_TN0Onz7uePD1-mN8u6P5ogRTd_mk_xHCL8ItxPG3UQn1w)
 
+fig[5]PCB solder
+
 ### IR sensor
 
 ![fig-IR sensor[13]](https://upload.wikimedia.org/wikipedia/commons/e/eb/IRsensor2.jpg)
+
+fig[6]IR sensor
 
 * IR sensor which sense the object surroundings to it.
 * It also detects the temperature of the object.
@@ -171,3 +175,5 @@ https://www.google.co.in/url?sa=t&source=web&rct=j&url=https://m.youtube.com/wat
 [2]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS96SjqBrQgriG3fy59Uhw935s3gUDH6uSWvmpqy4KmfTEDtbb2
 [3]https://upload.wikimedia.org/wikipedia/commons/7/71/Arduino-uno-perspective-transparent.png
 [4]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThm6WyxtL0EM4I2KHC7-MfPsjphC-NgxQ3y_vnV59jKxNkfhSw
+[5]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHHGHb_TN0Onz7uePD1-mN8u6P5ogRTd_mk_xHCL8ItxPG3UQn1w
+[6]https://upload.wikimedia.org/wikipedia/commons/e/eb/IRsensor2.jpg
