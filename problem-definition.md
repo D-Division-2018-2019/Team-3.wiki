@@ -30,7 +30,7 @@
 
 ### Pair-wise comparison chart(PCC)
 
-|objectives|Automatic|Safe to use|perform motion on ground |Portable|Score|
+|objectives|Automatic|Safe to use|Hitting the target|Portable|Score|
 |----------|---------|-----------|---------------|--------|-----|
 |Automatic|*****|0|1|1|2|
 |Safe to use|1|*****|1|1|3|
