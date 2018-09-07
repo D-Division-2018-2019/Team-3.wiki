@@ -71,6 +71,8 @@ A rechargeable battery, storage battery, secondary cell, or accumulator is a typ
 
 ![fig-Rechargeable Battery](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThm6WyxtL0EM4I2KHC7-MfPsjphC-NgxQ3y_vnV59jKxNkfhSw)
 
+fig[4] Rechargeable battery
+
  ### PCB solder
 
 Printed circuit board is the most common name but may also be called “printed wiring boards” or “printed wiring cards”.It is a board that has lines and pads that connect various points together there are traces that electrically connect the various connectors and components to each other.A pcb allows signals and power to be routed between physical devices.[5]
@@ -168,3 +170,4 @@ https://www.google.co.in/url?sa=t&source=web&rct=j&url=https://m.youtube.com/wat
 ## * Image Citation
 [2]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS96SjqBrQgriG3fy59Uhw935s3gUDH6uSWvmpqy4KmfTEDtbb2
 [3]https://upload.wikimedia.org/wikipedia/commons/7/71/Arduino-uno-perspective-transparent.png
+[4]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThm6WyxtL0EM4I2KHC7-MfPsjphC-NgxQ3y_vnV59jKxNkfhSw
