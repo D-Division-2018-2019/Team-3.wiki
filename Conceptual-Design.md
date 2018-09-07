@@ -39,7 +39,7 @@ and takes the missiles|
 |User action| Machine response|
 |---------------|-------------------------|
 |a. Set the target||
-|Command the missile launcher to launch the missile| It accepts the command and launches the missile|
+|b.Command the missile launcher to launch the missile| It accepts the command and launches the missile|
 
 
 ### 4.	Movement of the missile launcher
