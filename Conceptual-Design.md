@@ -2,6 +2,7 @@
 
 ### Problem defination
 
+Design the missile launcher which should be safe to use ,automatic,portable and should hit the target. It should be 20 cm in length,15 cm in height ,600-800 gm in weight and should cost less than 4000/-.Missile should travel certain distance,sense the object near to it and should indicate the task completion.
 
 
 
@@ -22,15 +23,14 @@
 
 |User action| Machine response|
 |---------------|-------------------------|
-|Command the missile launcher for loading the missile| Accepts the command
-and takes the missiles|
+|Providing the missiles| Accepts the missiles|
 
 
 ### 2.	Storing the missiles
 
 |User  action| Machine response|
 |---------------|--------------------------|
-|Providing missiles to the launcher| Accepts the missiles and stores it|
+|| Stores the missile|
 
 
 ### 3.	Launching the missiles
