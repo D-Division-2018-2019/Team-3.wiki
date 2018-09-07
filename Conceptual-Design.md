@@ -69,8 +69,7 @@ Design the missile launcher which should be safe to use ,automatic,portable and 
 | 1.| Storing of missiles| Using plywood and PVC pipes, square shape| Triangular  shape| Circular shape| In straight line|
 | 2.| Launching the missile| Spring mechanisim |DC motors and wheels |Vacuum | Blower|wooden pad and stepper motor|
 | 3.| Command for movement of the missile launcher| Using  remote| Using joy stick| Gyroscope sensor| Lever| voice controlling|
-|4.| Basement of launcher| Wheels and square like shape| Wagon wheels | omni wheels  |
-| Conveyor belt| 
+|4.| Basement of launcher| Wheels and square like shape| Wagon wheels | omni wheels |Conveyor belt| 
 5.|Charging the battery| Removing the battery and charging | Directly connecting charger to the launcher|||
 
 ### Some Designs
