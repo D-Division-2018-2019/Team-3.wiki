@@ -7,3 +7,62 @@
 
 ### User Case diagram
 
+![screenshot 4](https://user-images.githubusercontent.com/42504509/45200593-75397000-b226-11e8-9840-36e00ec7e2ab.png)
+
+
+## Table of users and system interaction
+
+### 1.	Loading the missiles
+
+|User action| Machine response|
+|---------------|-------------------------|
+|Command the missile launcher for loading the missile| Accepts the command
+and takes the missiles|
+
+
+### 2.	Storing the missiles
+
+|User  action| Machine response|
+|---------------|--------------------------|
+|Providing missiles to the launcher| Accepts the missiles and stores it|
+
+
+### 3.	Launching the missiles
+
+
+|User action| Machine response|
+|---------------|-------------------------|
+|a. Set the target||
+|Command the missile launcher to launch the missile| It accepts the command and launches the missile|
+
+
+### 4.	Movement of the missile launcher
+
+
+|User action| Machine response|
+|---------------|-------------------------|
+|Command the missile launcher  to move and make movement| Accepts the command and moves straight, turns left, turns right and also movement of launching unit|
+
+
+### 5.	Charging the battery
+
+
+|User action| Machine response|
+|-----------|-----------------|
+|Charging the battery||
+
+
+•### 	Morphological chart
+
+
+| SL no. |Function| Mean1| Mean2| Mean3| Mean4| Mean5|
+|-----------|----------|----------|-----------|----------|----------|---------|
+| 1.| Storing of missiles| Using plywood and PVC pipes, square shape| Triangular  shape| Circular shape| In straight line|
+| 2.| Launching the missile| Spring mechanisim |DC motors and wheels |Vacuum | Blower|
+| 3.| Command for movement of the missile launcher| Using  remote| Using joy stick| Gyroscope sensor| Lever| voice controlling|
+|4.| Basement of launcher| Wheels and square like shape| Wagon wheels | omni wheels  |
+| 5.|Charging the battery| Removing the battery and charging | Directly connecting charger to the launcher|||
+
+
+
+
