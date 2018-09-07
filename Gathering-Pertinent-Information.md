@@ -131,11 +131,15 @@ It will launch a tennis ball through air about 25 feet and roll on for another 2
 
 ![fig-fetch-o-matic ball launcher](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3cafs5kW0l_qVepBc4gQjwtjC6ED74vjFECoq1-u7CoZfIoGN)
 
+fig[7]FOM ball launcher 
+
  ### 2. Ping pong ball launcher
 
 The machine was constructed using a pair of foam wheels and motors ,which is used to launch the ping pong ball.The balls are stored above the wheels in a cardboard tube and released by a mechanical flap when triggered.[2]
 
 ![fig-Ping Pong ball launcher](https://cdn.thisiswhyimbroke.com/images/chain-reaction-ping-pong-game.jpg)
+
+fig[8]Ping pong ball launcher
 
 
 ### 3. Anti- aircraft missile launcher
@@ -146,15 +150,22 @@ Toy anti aircraft missile launcher uses tactile switches that are wired to a cor
 
 ![fig-anti aircraft missile launcher](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfrOPlSaBfxRPKxjNerOnOJypLkRwGp67YXyqB3WZ-e6bhZsqbQA)
 
+fig[9]Anti-missile launcher
+
  ###  4. Stinger missiles
  Stinger missiles are the basic fireworks rocket missiles  which are 3/4-inch x 3-inches long. These should be parallel wound tubes with a wall-thickness between 1/8-inch and 1/4-inch. Skylighter TU1060 tubes were designed specifically for these motors for a reason: Their thinner walls mean this short rocket is carrying less dead weight and will fly higher.
+
 ![fig-stinger missiles](https://upload.wikimedia.org/wikipedia/commons/9/9b/Stinger.jpg)
+
+fig[10]Stingers missile launcher
 
 
 
 ### 5.  Mini missile launcher
 
 ![fig-Mini missile launcher](https://upload.wikimedia.org/wikipedia/commons/1/11/FCS-MULE-ARV-2007.jpg)
+
+fig[11]Mini launcher 
 
 https://www.google.co.in/url?sa=t&source=web&rct=j&url=https://m.youtube.com/watch%3Fv%3DQ_Ezlmnb5m4&ved=2ahUKEwjGyLbM9I_dAhUINo8KHZYIDH4QtwIwDnoECAAQAQ&usg=AOvVaw0o0-d8OOQhOrJ4dr0tAV8p
 
@@ -177,3 +188,8 @@ https://www.google.co.in/url?sa=t&source=web&rct=j&url=https://m.youtube.com/wat
 [4]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThm6WyxtL0EM4I2KHC7-MfPsjphC-NgxQ3y_vnV59jKxNkfhSw
 [5]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHHGHb_TN0Onz7uePD1-mN8u6P5ogRTd_mk_xHCL8ItxPG3UQn1w
 [6]https://upload.wikimedia.org/wikipedia/commons/e/eb/IRsensor2.jpg
+[7]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3cafs5kW0l_qVepBc4gQjwtjC6ED74vjFECoq1-u7CoZfIoGN
+[8]https://cdn.thisiswhyimbroke.com/images/chain-reaction-ping-pong-game.jpg
+[9]https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfrOPlSaBfxRPKxjNerOnOJypLkRwGp67YXyqB3WZ-e6bhZsqbQA
+[10]https://upload.wikimedia.org/wikipedia/commons/9/9b/Stinger.jpg
+[11]https://upload.wikimedia.org/wikipedia/commons/1/11/FCS-MULE-ARV-2007.jpg
