@@ -2,7 +2,7 @@
 
 ### Problem defination
 
-Design the missile launcher which should be safe to use , automatic, portable and should travel some distance. It should cost less than 4000/-,launch at least one missile and should weight maximum of 600-800gm. It should sense the object near to it.
+
 
 
 
