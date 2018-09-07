@@ -11,7 +11,7 @@
 |1.|Whether the missile launcher should be safe to use?|Establish Client’s objective|It should be safe to use|
 |2.|Whether it should be portable?||It should be portable.|
 |3.|How missile launcher to be controlled?||It should be controlled automatically|
-|4.|Whether it should move on the ground?||It should move on the ground|  
+|4.|Whether it should hit the target?||yes.|  
 |5.|What should be the cost of missile launcher?|Identify constraints|It should cost less then 4000/-|
 |6.| What should be the length of the missile launcher?||It should be 20 cm in length|
 |7.|What should be the height of the missile launcher?||It should be 15 cm in height|
