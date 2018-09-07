@@ -81,6 +81,17 @@ Design the missile launcher which should be safe to use ,automatic,portable and 
 
 ![img_20180907_121231](https://user-images.githubusercontent.com/42504509/45203009-5f649300-b298-11e8-9c55-34ab294f5f61.jpg)
 
+2.
+* Storing-circular shape.
+* Launching-Wheels and dc motor.
+* Controlling -using joy stick.
+* Basement-conveyer belt.
+
+![img_20180907_152932](https://user-images.githubusercontent.com/42504509/45213523-651ca180-b2b5-11e8-9413-0b6870233520.jpg)
+
+
+
+
 
 
 
