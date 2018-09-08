@@ -96,7 +96,7 @@ fig[6]IR sensor
 ## * Existing solution to the problem
 
 Mini missile launcher which already exist in market are not ensuring the safety of the kids.
-They are made up of plastic material and are not automatic to control,which does not entertain 
+They are made up of low plastic material and are not automatic to control,which does not entertain 
 the kids.And also they do not use the rechargeable battery.
 
 
