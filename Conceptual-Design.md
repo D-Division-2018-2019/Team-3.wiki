@@ -71,7 +71,8 @@ Design the missile launcher which should be safe to use ,automatic,portable and 
 
 ### Glass box
 
-![screenshot 20](https://user-images.githubusercontent.com/42504509/45251319-f4977400-b2f8-11e8-946a-18a3eb2eea65.png)
+![screenshot 23](https://user-images.githubusercontent.com/42504509/45251386-31179f80-b2fa-11e8-8b00-07a66f55e403.png)
+
 
 
 
