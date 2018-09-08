@@ -7,8 +7,10 @@ Design the missile launcher which should be safe to use ,automatic,portable and 
 ### List of inputs and outputs of the missile launcher
 
 |Input|output|
-|
-
+|-----|------|
+|Power supply|Heat|
+|Missile|Missile|
+|Data type(By voice controlling)|Mechanical energy| 
 
 
 
