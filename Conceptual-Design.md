@@ -6,6 +6,9 @@ Design the missile launcher which should be safe to use ,automatic,portable and 
 
 ### List of inputs and outputs of the missile launcher
 
+|Input|output|
+|
+
 
 
 
