@@ -4,6 +4,8 @@
 
 Design the missile launcher which should be safe to use ,automatic,portable and should hit the target. It should be 20 cm in length,15 cm in height ,600-800 gm in weight and should cost less than 4000/-.Missile should travel certain distance,sense the object near to it and should indicate the task completion.
 
+### List of inputs and outputs of the missile launcher
+
 
 
 
