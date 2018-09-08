@@ -28,7 +28,7 @@ fig[2] Rocket launcher
 |5|PVC pipes|||
 |6|wheels|For motion||
 |7|LED lights|||
-|8|Resistors|||
+|8|Resistors||www.resistorguide.com/what-is-a-resistor/|
 |9|Jumper wires|Interconnect the components|https://www.exploringarduino.com/parts/jumper-wires/|
 |10|Acrylic sheet|Thermoformability|https://makezine.com/2015/10/29/skill-builder-acrylic/|
 |11|IR sensor|sense the surrounding objects|https://www.electronicshub.org/ir-sensor/|
