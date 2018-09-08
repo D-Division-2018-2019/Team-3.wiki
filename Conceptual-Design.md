@@ -97,7 +97,7 @@ Design the missile launcher which should be safe to use ,automatic,portable and 
 * Controlling-Using remote.
 * Chais-Wagon wheels.
 
-![img_20180907_121231](https://user-images.githubusercontent.com/42504509/45203009-5f649300-b298-11e8-9c55-34ab294f5f61.jpg)
+
 
 2.
 
