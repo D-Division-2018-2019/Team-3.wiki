@@ -24,7 +24,8 @@ fig[2] Rocket launcher
 |1|Arduino UNO|AVR ATmega328 microcontroller|https://www.google.co.in/url?sa=t&source=web&rct=j&url=https://store.arduino.cc/usa/arduino-uno-rev3&ved=2ahUKEwiHq5DTkZHdAhUBaI8KHaSjBcQQFjAMegQIAhAB&usg=AOvVaw1iWFcO9CgjAfrXZIK_e8xS|
 |2|DC motor|helps in rotational motion||
 |3|Rechargeable Battery|Electrochemistry|https://www.google.co.in/url?sa=t&source=web&rct=j&url=https://en.m.wikipedia.org/wiki/Rechargeable_battery&ved=2ahUKEwiEsfWpkpHdAhWLMo8KHWUjBIUQFjAOegQIBBAB&usg=AOvVaw0wsMx6wZBT_p2E-02rDTYb|
-|4|PCB solder|Allows signal and power between devices||
+|4|PCB solder|Allows signal and power between devices|https://www.build-electronic-circuits.com/how-to-solder/|
+
 |5|PVC pipes|||
 |6|wheels|For motion||
 |7|LED lights|||
