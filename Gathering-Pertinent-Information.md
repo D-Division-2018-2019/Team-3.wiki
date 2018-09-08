@@ -29,7 +29,7 @@ fig[2] Rocket launcher
 |6|wheels|For motion||
 |7|LED lights|||
 |8|Resistors|||
-|9|Jumper wires|Interconnect the components||
+|9|Jumper wires|Interconnect the components|https://www.exploringarduino.com/parts/jumper-wires/|
 |10|Acrylic sheet|Thermoformability||
 |11|IR sensor|sense the surrounding objects|https://www.electronicshub.org/ir-sensor/|
 
