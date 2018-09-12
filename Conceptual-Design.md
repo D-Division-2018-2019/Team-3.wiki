@@ -125,7 +125,8 @@ Design the missile launcher which should be safe to use ,automatic,portable and 
 3.
 
 
-![img_20180908_140027](https://user-images.githubusercontent.com/42504509/45252127-96f23e80-b36f-11e8-9e6c-fb9d06d839be.jpg)
+![img_20180912_124738](https://user-images.githubusercontent.com/42504509/45408504-24909f80-b68a-11e8-9161-c4a41a3d0f7d.jpg)
+
 
 * Storing-Triangular shape.
 * Launching-wooden sheet and stepper motor
