@@ -1,3 +1,10 @@
+### Objectives
+
+1. Safe to use.
+2. Easy to use.
+3. Hitting the target.
+4. Portability
+
 ### Weightage for objectives
 
 |Objectives| Weightage|
