@@ -1,4 +1,4 @@
-Weightage for objectives
+### Weightage for objectives
 
 |Objectives| Weightage|
 |--------------|---------------|
@@ -7,7 +7,7 @@ Weightage for objectives
 |Hitting the target|7|
 |Portable|5|
 
-PUGH Chart
+### PUGH Chart
 
 |Objectives| Design idea 1|Design idea 2|design idea 3|design idea 4|
 |---------------|------------------|------------------|-----------------|------------------|
