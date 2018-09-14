@@ -1,6 +1,10 @@
-# product
+# product Architecture
+
+### Functional structure
 
 ![screenshot 29](https://user-images.githubusercontent.com/42504509/45567555-f38da780-b80e-11e8-86d6-07928b6a1d6e.png)
+
+### Clustering of associated functions and sub functions into module chunks
 
 ![screenshot 36](https://user-images.githubusercontent.com/42504509/45567626-28016380-b80f-11e8-89ad-a50fc06a6efe.png)
 
