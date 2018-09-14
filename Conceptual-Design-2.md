@@ -75,4 +75,8 @@
 | - score|-10|0|-10|-5|
 |Total score|20|0|5|13| 
 
-### Hence the design 1 is selected. 
+### Hence the design 1 is selected.
+
+ ### Functional Structure with clustering.
+
+![screenshot 36](https://user-images.githubusercontent.com/42504509/45536081-39b61d00-b7b5-11e8-996b-025ffc470191.png)
