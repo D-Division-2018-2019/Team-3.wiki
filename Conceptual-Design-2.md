@@ -13,14 +13,16 @@
 ![img_20180912_124447](https://user-images.githubusercontent.com/42504509/45532524-06ee4200-b812-11e8-9322-5ee85f609151.jpg)
 
 
-1.	For the motion of the launcher omni wheels are used.
-2.	To sense the object IR sensor is used.
-3.	For launching the balls DC motor and belts are used.
-
 
 ### Design3
 
 ![img_20180912_124738](https://user-images.githubusercontent.com/42504509/45532872-3b163280-b813-11e8-9e55-0bcad9d63084.jpg)
+
+
+
+1.	For the motion of the launcher omni wheels are used.
+2.	To sense the object IR sensor is used.
+3.	For launching the balls DC motor and belts are used.
 
 
 
