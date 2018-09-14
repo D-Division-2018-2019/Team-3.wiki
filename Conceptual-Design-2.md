@@ -12,6 +12,10 @@
 
 ![img_20180912_124447](https://user-images.githubusercontent.com/42504509/45532524-06ee4200-b812-11e8-9322-5ee85f609151.jpg)
 
+1. For the motion of missile launcher wagon wheels are used.
+2. To sense the object IR sensor is used.
+3. For launching the balls Dc motor and belt is used.
+
 
 
 ### Design3
