@@ -8,3 +8,27 @@
 
 
 ![screenshot 38](https://user-images.githubusercontent.com/42504509/45567347-634f6280-b80e-11e8-8dfd-02932764e747.png)
+
+### Interaction details between sub systems
+
+|||Basement| Loading and storing unit|
+|-|-|------------|------------------------------------|
+|Launching unit| Material| No| Yes|
+||Energy| Yes| No|
+||Data| No| No|
+||Spatial| Yes| No|
+  
+|||Launching unit| Loading and storing unit|
+|-|-|------------------|---------------------------------|
+|Basement| Material| No| No|
+||Energy| Yes| No|
+||Data| No| No|
+||Spatial| Yes| No|
+
+|||Launching unit| Basement|
+|-|-|------------------|--------------|
+|Loading and storing unit| Material| Yes| No|
+||Energy| No| No|
+||Data| No| No|
+||Spatial| No| No|
+ 
