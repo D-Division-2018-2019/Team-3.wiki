@@ -3,6 +3,11 @@
 
 ![img_20180912_090308](https://user-images.githubusercontent.com/42504509/45463102-7425a880-b728-11e8-91c5-74b0b43d4f68.jpg)
 
+1.	For the motion of the launcher normal wheels are used.
+2.	To sense the object IR sensor is used.
+3.	For launching the balls Rack and pinion mechanism is used.
+
+
 ### Design2
 
 ![img_20180912_124447](https://user-images.githubusercontent.com/42504509/45532524-06ee4200-b812-11e8-9322-5ee85f609151.jpg)
