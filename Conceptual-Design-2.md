@@ -65,3 +65,5 @@
 |+ score|30|0|15|18|
 | - score|-10|0|-10|-5|
 |Total score|20|0|5|13| 
+
+### Hence the design 1 is selected. 
