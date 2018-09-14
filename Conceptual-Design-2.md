@@ -23,10 +23,6 @@
 ![img_20180912_124738](https://user-images.githubusercontent.com/42504509/45532872-3b163280-b813-11e8-9e55-0bcad9d63084.jpg)
 
 
-1.	For the motion of the launcher conveyer belt is used.
-2.	To sense the object IR sensor is used.
-3.	For launching the balls blower is used.
-
 
 
 ### Design4
@@ -35,6 +31,13 @@
 
 
 ![img_20180908_140740](https://user-images.githubusercontent.com/42504509/45252216-9ad29080-b370-11e8-83ea-c2c56f6fc6c0.jpg)
+
+
+
+1.	For the motion of the launcher conveyor belt is used.
+2.	To sense the object IR sensor is used.
+3.	For launching the balls blower is used.
+
 
 
 
