@@ -1,9 +1,3 @@
-### Functional Structure with clustering.
-
-![screenshot 36](https://user-images.githubusercontent.com/42504509/45536081-39b61d00-b7b5-11e8-996b-025ffc470191.png)
-
-
-
 ### Design1
 
 
