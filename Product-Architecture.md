@@ -12,7 +12,8 @@
 
 ### Component Hierarchy
 
-![screenshot 38](https://user-images.githubusercontent.com/42504509/45567347-634f6280-b80e-11e8-8dfd-02932764e747.png)
+![screenshot 49](https://user-images.githubusercontent.com/42504509/45582493-f962a780-b865-11e8-94e5-dd21e91ee750.png)
+
 
 ### Interaction details between sub systems
 
