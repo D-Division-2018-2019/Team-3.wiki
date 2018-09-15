@@ -7,7 +7,8 @@
 
 ### Clustering of associated functions and sub functions into module chunks
 
-![screenshot 49](https://user-images.githubusercontent.com/42504509/45582493-f962a780-b865-11e8-94e5-dd21e91ee750.png)
+![screenshot 51](https://user-images.githubusercontent.com/42504509/45582874-798c0b80-b86c-11e8-8476-22f6638476bd.png)
+
 
 
 
