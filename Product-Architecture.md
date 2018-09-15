@@ -43,4 +43,7 @@
 ||Energy| No| No|
 ||Data| No| No|
 ||Spatial| No| No|
+
+
+* There is the transfer of balls from storing unit to launching unit
  
