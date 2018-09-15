@@ -67,12 +67,12 @@
 
 |Objectives| Design idea 1|Design idea 2|design idea 3|design idea 4|
 |---------------|------------------|------------------|-----------------|------------------|
-|Safe to use| - |Datum| 0|+|
-|Easy to use|+|Datum|++|+|
+|Safe to use| 0 |Datum| 0|+|
+|Easy to use|+|Datum|+|+|
 |Portable|0|Datum|0|0|
-|Hitting the target|+|Datum|++| - |
-|+ score|15|0|30|18|
-| - score|-10|0|0|-5|
+|Hitting the target|++|Datum|+| - |
+|+ score|22|0|15|18|
+| - score|0|0|0|-5|
 |Total score|5|0|30|13| 
 
 * Hence the design 3 is selected.
