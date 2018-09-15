@@ -71,9 +71,9 @@
 |Easy to use|+|Datum|++|+|
 |Portable|0|Datum|0|0|
 |Hitting the target|+|Datum|++| - |
-|+ score|15|0|15|18|
-| - score|-10|0|-10|-5|
-|Total score|5|0|5|13| 
+|+ score|15|0|30|18|
+| - score|-10|0|0|-5|
+|Total score|5|30|5|13| 
 
 ### Hence the design 1 is selected.
 
