@@ -67,7 +67,7 @@
 
 |Objectives| Design idea 1|Design idea 2|design idea 3|design idea 4|
 |---------------|------------------|------------------|-----------------|------------------|
-|Safe to use| - |Datum| - |+|
+|Safe to use| - |Datum| 0|+|
 |Easy to use|+|Datum|++|+|
 |Portable|0|Datum|0|0|
 |Hitting the target|+|Datum|++| - |
