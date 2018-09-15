@@ -162,13 +162,13 @@ Design the missile launcher which should be safe to use ,automatic,portable and 
 
 |Objectives| Design idea 1|Design idea 2|design idea 3|design idea 4|
 |---------------|------------------|------------------|-----------------|------------------|
-|Safe to use| 0 |Datum| 0|+|
+|Safe to use| 0|Datum| -|+|
 |Easy to use|+|Datum|+|+|
 |Portable|0|Datum|0|0|
 |Hitting the target|++|Datum|+| - |
 |+ score|22|0|15|18|
-| - score|0|0|0|-5|
-|Total score|5|0|30|13| 
+| - score|0|0|-10|-5|
+|Total score|22|0|5|13| 
 
 * Hence the design 1 is selected.
 
