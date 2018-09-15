@@ -6,7 +6,8 @@
 
 ### Clustering of associated functions and sub functions into module chunks
 
-![screenshot 36](https://user-images.githubusercontent.com/42504509/45567626-28016380-b80f-11e8-89ad-a50fc06a6efe.png)
+![screenshot 44](https://user-images.githubusercontent.com/42504509/45582213-d2ee3d80-b860-11e8-8b0f-410a458b203b.png)
+
 
 ### Component Hierarchy
 
