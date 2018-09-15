@@ -2,7 +2,8 @@
 
 ### Functional structure
 
-![screenshot 29](https://user-images.githubusercontent.com/42504509/45567555-f38da780-b80e-11e8-86d6-07928b6a1d6e.png)
+![screenshot 46](https://user-images.githubusercontent.com/42504509/45582275-b1da1c80-b861-11e8-8612-bd1bb5c299bb.png)
+
 
 ### Clustering of associated functions and sub functions into module chunks
 
