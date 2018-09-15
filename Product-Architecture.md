@@ -56,3 +56,13 @@
 * To rotate the geneva wheel power is supplied from locomotory unit.
 * Controlling the rotation of geneva wheel by Bluetooth.
  
+|||Launching unit|Locomotory unit|Loading and storing unit|
+|-|-|------------|---------------|------------------------|
+|Controlling unit|Material|No|No|No|
+||Energy|No|No|No|
+||Data|No|No|No|
+||Spatial|Yes|Yes|Yes|
+
+* Launching and setting target is controlled by Bluetooth.
+* The movement of the chassis is controlled using Bluetooth.
+* Controlling the rotation of geneva wheel by Bluetooth.
