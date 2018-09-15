@@ -21,9 +21,11 @@
 ||Data| No| No|
 ||Spatial| Yes| No|
 
-|There is the transfer of balls from storing unit to launching unit|
-|------------------------------------------------------------------|
-|As there is the battery in the basement, there is flow of energy between basement and launching unit|
+* There is the transfer of balls from storing unit to launching unit
+
+* As there is the battery in the basement, there is flow of energy between basement and launching unit
+
+* Launching unit should be moved in order to set the target so there is motion between Launching unit and basement.
   
 |||Launching unit| Loading and storing unit|
 |-|-|------------------|---------------------------------|
@@ -31,6 +33,9 @@
 ||Energy| Yes| No|
 ||Data| No| No|
 ||Spatial| Yes| No|
+
+* As there is the battery in the basement,there is the flow of energy from basement to launching unit.
+* Launching unit should be moved in order to set the target so there is motion between Launching unit and basement.
 
 |||Launching unit| Basement|
 |-|-|------------------|--------------|
