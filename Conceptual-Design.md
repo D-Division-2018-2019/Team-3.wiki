@@ -142,6 +142,37 @@ Design the missile launcher which should be safe to use ,automatic,portable and 
 * Controlling-using lever.
 * Basement-conveyer belt
 
+### Objectives
+
+1. Safe to use.
+2. Easy to use.
+3. Hitting the target.
+4. Portability
+
+### Weightage for objectives
+
+|Objectives| Weightage|
+|--------------|---------------|
+|Safe to use|10|
+|Easy to use|8|
+|Hitting the target|7|
+|Portable|5|
+
+### PUGH Chart
+
+|Objectives| Design idea 1|Design idea 2|design idea 3|design idea 4|
+|---------------|------------------|------------------|-----------------|------------------|
+|Safe to use| 0 |Datum| 0|+|
+|Easy to use|+|Datum|+|+|
+|Portable|0|Datum|0|0|
+|Hitting the target|++|Datum|+| - |
+|+ score|22|0|15|18|
+| - score|0|0|0|-5|
+|Total score|5|0|30|13| 
+
+* Hence the design 1 is selected.
+
+
 
 
 
