@@ -19,35 +19,37 @@
 
 ### Interaction details between sub systems
 
-|||Basement| Loading and storing unit|
-|-|-|------------|------------------------------------|
-|Launching unit| Material| No| Yes|
-||Energy| Yes| No|
-||Data| No| No|
-||Spatial| Yes| No|
+|||Locomotory unit| Loading and storing unit| Controlling unit|
+|-|-|------------|------------------------------------|-------|
+|Launching unit| Material| No| Yes| No|
+||Energy| Yes| No|No|
+||Data| No| No|Yes|
+||Spatial| Yes| Yes|No|
 
 * There is the transfer of balls from storing unit to launching unit
 
 * As there is the battery in the basement, there is flow of energy between basement and launching unit
 
-* Launching unit should be moved in order to set the target so there is motion between Launching unit and basement.
+* Launching unit should be moved in order to set the target so there is motion between Launching unit and basement and storing unit is connected to launching unit.
+* Launching and setting target is controlled by Bluetooth. 
   
-|||Launching unit| Loading and storing unit|
-|-|-|------------------|---------------------------------|
-|Basement| Material| No| No|
-||Energy| Yes| No|
-||Data| No| No|
-||Spatial| Yes| No|
+|||Launching unit| Loading and storing unit| Controlling unit|
+|-|-|------------------|---------------------------------|---|
+|Locomotory unit| Material| No| No|No|
+||Energy| Yes| Yes|No|
+||Data| No| No| Yes|
+||Spatial| Yes| No| No|
 
-* As there is the battery in the basement,there is the flow of energy from basement to launching unit.
+* As there is the battery in the basement,there is the flow of energy from basement to launching unit and storing unit.
 * Launching unit should be moved in order to set the target so there is motion between Launching unit and basement.
+* The movement of the chassis is controlled using Bluetooth.
 
-|||Launching unit| Basement|
-|-|-|------------------|--------------|
-|Loading and storing unit| Material| Yes| No|
-||Energy| No| No|
-||Data| No| No|
-||Spatial| No| No|
+|||Launching unit| Locomotory unit| Controlling unit|
+|-|-|------------------|--------------|-------------|
+|Loading and storing unit| Material| Yes| No|No|
+||Energy| No| No|No|
+||Data| No| No|Yes|
+||Spatial| yes| No|No|
 
 
 * There is the transfer of balls from storing unit to launching unit
