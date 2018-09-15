@@ -75,13 +75,13 @@
 | - score|0|0|0|-5|
 |Total score|5|0|30|13| 
 
-* Hence the design 3 is selected.
+* Hence the design 1 is selected.
 
 ### Justification
 
 |Design no| Objective| Score| Justification|
 |-------------|--------------|---------|---------------|
-|1| Safe to use| -10| As there is a usage of spring and the movement of pinion it may harm|
+|1| Safe to use| 0| As there is a usage of spring and the movement of pinion it may harm|
  ||Easy to use|+8| |
 ||Portable| 0| |
 ||Hitting the target| +7| Here rack and pinion is used in launching unit ,the ball gets sufficient force to launch|
