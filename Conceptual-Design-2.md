@@ -73,9 +73,9 @@
 |Hitting the target|+|Datum|++| - |
 |+ score|15|0|30|18|
 | - score|-10|0|0|-5|
-|Total score|5|30|5|13| 
+|Total score|5|0|30|13| 
 
-### Hence the design 1 is selected.
+## Hence the design 3 is selected.
 
  ### Functional Structure with clustering.
 
