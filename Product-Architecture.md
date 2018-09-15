@@ -47,10 +47,12 @@
 |||Launching unit| Locomotory unit| Controlling unit|
 |-|-|------------------|--------------|-------------|
 |Loading and storing unit| Material| Yes| No|No|
-||Energy| No| No|No|
+||Energy| No| Yes|No|
 ||Data| No| No|Yes|
 ||Spatial| yes| No|No|
 
 
-* There is the transfer of balls from storing unit to launching unit
+* There is the transfer of balls from storing unit to launching unit.
+* To rotate the geneva wheel power is supplied from locomotory unit.
+* Controlling the rotation of geneva wheel by Bluetooth.
  
