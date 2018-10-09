@@ -1,3 +1,5 @@
+# Bill of materials 
+
 |SL.no| Part name| Material with which the part is made up of| Description about the part| Quantity required|
 |-------|--------------|----------------------------------------------------------|-----------------------------------|----------------------------|
 |1.|DC-geared motor||12V,10rpm|1|
@@ -9,6 +11,8 @@
 |7.||Nut and bolt|4mm|30|
 |8.|Relay|||1|
 |9.||Spring||1|
+
+# Flow chart
 
 
 ![screenshot 54](https://user-images.githubusercontent.com/42504509/46659805-7a157a80-cb6a-11e8-9d01-2e9440922f97.png)
