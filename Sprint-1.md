@@ -18,4 +18,10 @@
 ![screenshot 54](https://user-images.githubusercontent.com/42504509/46659805-7a157a80-cb6a-11e8-9d01-2e9440922f97.png)
 
 
+# Circuit diagram
+
+![screenshot 56](https://user-images.githubusercontent.com/42504509/46789111-98a57e00-ccf0-11e8-9464-9a83608e3e00.png)
+
+
+
  
