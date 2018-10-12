@@ -4,9 +4,9 @@
 |-------|--------------|----------------------------------------------------------|-----------------------------------|----------------------------|
 |1.|Johnson motor||<100 rpm|1|
 |2.|Microcontroller| Arduino mega| AT2560|1|
-|3.| Basement| Acrylic sheet| tough, high, strength (200*100*5)mm|1|
-|4.||Acrylic sheet|(80*200*3)mm|2|
-|5.||Acrylic sheet|(60*100*3| 1|
+|3.| Basement| Acrylic sheet| tough, high, strength (200 *100 *5)mm|1|
+|4.||Acrylic sheet|(80 *200 *3)mm|2|
+|5.||Acrylic sheet|(60 *100 *3)mm| 1|
 |6.|Launcher|Rack and pinion| |1|
 |7.||Nut and bolt|4mm|30|
 |8.|Relay|||1|
