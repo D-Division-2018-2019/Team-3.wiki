@@ -10,5 +10,11 @@ Our missile launcher has many astonishing features that makes it stand taller. W
 ## Functions of our project
 The provisions in the device are made in such a way that, the missiles can be easily loaded, stored, and can be launched. The movement of the missile launcher tank adds to the features.
 
+## Drawbacks in the existing Solutions
+The mini missile launcher which already exists in market does not ensure the safety unlike AWM-5. This may lead in harming the young children. The existing devices use low quality materials in the building, like plastics, wires etc. This bringd in the question of sustainability of the device's working. If with fault, kids consume any part, can lead to serious health injuries physically. they do not use rechargeable batteries, hence are not economical. These devices are not wired with precision, that may cause Short Circuits. That makes it Dangerous to work on.
+
+## How does our Project Overcome the Drawback of the Existing Solution
+The mini missile launcher we have built is made with utmost safety, that ensures the care for the kids those who would be using this. We have used Best quality of the material which proves it to be more sustainable. The launcher would fascinate the users as it works on wireless condition, that uses Bluetooth device for controlling. Hence this makes our Missile Launcher, The AWM-5 much better than those which are already existing in the market.  
+
 
 
