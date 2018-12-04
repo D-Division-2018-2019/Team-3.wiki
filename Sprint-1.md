@@ -11,7 +11,7 @@
 |7.||Nut and bolt|4mm|30|
 |8.|Relay|||1|
 |9.||Spring||1|
-|10|Cam|Acrylic sheet|||1|
+|10|Cam|Wood|||1|
 
 # Flow chart
 
