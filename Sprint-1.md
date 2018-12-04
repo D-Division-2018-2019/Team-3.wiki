@@ -5,13 +5,11 @@
 |1.|DC Geared motor||60 rpm|1|
 |2.|Microcontroller| Arduino mega| AT2560|1|
 |3.| Basement| Acrylic sheet| tough, high, strength (200 *100 *5)mm|1|
-|4.||Acrylic sheet|(80 *200 *3)mm|2|
-|5.||Acrylic sheet|(60 *100 *3)mm| 1|
-|6.|Launcher|Rack and pinion| |1|
-|7.||Nut and bolt|4mm|30|
-|8.|Relay|||1|
-|9.||Spring||1|
-|10|Cam|Wood|||1|
+|4.|Launcher|Rack and pinion| |1|
+|5.|Nut and bolt||4mm|30|
+|6.|Relay|||1|
+|7.||Spring||1|
+|8.|Cam|Wood|||1|
 
 # Flow chart
 
