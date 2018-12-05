@@ -9,3 +9,8 @@
 |5.|Dummy shaft| Plastic and steel||2|
 |6.| Battery||12V|1|
 
+# Circuit diagram
+
+![screenshot 66](https://user-images.githubusercontent.com/42571058/49481520-2a58d580-f7e0-11e8-91be-9ea422379c93.png)
+
+
